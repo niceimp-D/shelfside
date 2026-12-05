@@ -1,0 +1,405 @@
+{
+  "generated_at": "2026-12-01T00:00:00Z",
+  "note": "Fictional catalog for development. Brands, prices and barcodes are invented.",
+  "store": {
+    "id": "demo-store",
+    "currency": "USD",
+    "locale": "en"
+  },
+  "categories": [
+    {
+      "id": "skincare",
+      "label": "Skincare"
+    },
+    {
+      "id": "haircare",
+      "label": "Haircare"
+    },
+    {
+      "id": "makeup",
+      "label": "Makeup"
+    }
+  ],
+  "products": [
+    {
+      "sku": "SS-1001",
+      "brand": "Northlight",
+      "name": "Daily Barrier Moisturiser",
+      "volume_ml": 50,
+      "barcode": "8800000000017",
+      "category": [
+        "skincare",
+        "moisturiser"
+      ],
+      "claims": [
+        "fragrance-free",
+        "ceramide"
+      ],
+      "variants": [
+        {
+          "id": "SS-1001-50",
+          "label": "50 ml",
+          "price": 12.5,
+          "stock": 24
+        }
+      ],
+      "campaign": {
+        "id": "CMP-01",
+        "label": "Shelf card: 15% off",
+        "ends_on": "2026-12-31"
+      },
+      "copy": {
+        "en": "A light ceramide cream for a barrier that has had a long week.",
+        "ko": "지친 피부 장벽을 위한 가벼운 세라마이드 크림."
+      },
+      "image": "products/SS-1001.jpg"
+    },
+    {
+      "sku": "SS-1002",
+      "brand": "Northlight",
+      "name": "Gentle Gel Cleanser",
+      "volume_ml": 150,
+      "barcode": "8800000000024",
+      "category": [
+        "skincare",
+        "cleanser"
+      ],
+      "claims": [
+        "pH 5.5",
+        "sulfate-free"
+      ],
+      "variants": [
+        {
+          "id": "SS-1002-150",
+          "label": "150 ml",
+          "price": 9.0,
+          "stock": 41
+        }
+      ],
+      "campaign": null,
+      "copy": {
+        "en": "A low-foam gel that cleans without the squeak.",
+        "ko": "당김 없이 씻어내는 저자극 젤 클렌저."
+      },
+      "image": "products/SS-1002.jpg"
+    },
+    {
+      "sku": "SS-2001",
+      "brand": "Halden",
+      "name": "Repair Hair Mask",
+      "volume_ml": 200,
+      "barcode": "8800000000031",
+      "category": [
+        "haircare",
+        "treatment"
+      ],
+      "claims": [
+        "protein",
+        "silicone-free"
+      ],
+      "variants": [
+        {
+          "id": "SS-2001-200",
+          "label": "200 ml",
+          "price": 14.0,
+          "stock": 12
+        },
+        {
+          "id": "SS-2001-400",
+          "label": "400 ml",
+          "price": 23.0,
+          "stock": 4
+        }
+      ],
+      "campaign": {
+        "id": "CMP-02",
+        "label": "Bundle: mask + shampoo",
+        "ends_on": "2026-12-20"
+      },
+      "copy": {
+        "en": "Five minutes once a week, for hair that has been bleached, ironed or both.",
+        "ko": "탈색과 고데기를 견뎌낸 모발을 위한 주 1회 5분 트리트먼트."
+      },
+      "image": "products/SS-2001.jpg"
+    },
+    {
+      "sku": "SS-1003",
+      "brand": "Northlight",
+      "name": "Mineral Sunscreen SPF50",
+      "volume_ml": 50,
+      "barcode": "8800000000046",
+      "category": [
+        "skincare",
+        "sunscreen"
+      ],
+      "claims": [
+        "mineral filters",
+        "no white cast"
+      ],
+      "variants": [
+        {
+          "id": "SS-1003-50",
+          "label": "50 ml",
+          "price": 16.0,
+          "stock": 30
+        }
+      ],
+      "campaign": null,
+      "copy": {
+        "en": "Zinc and titanium only, and it still sinks in.",
+        "ko": "징크·티타늄만으로 만든 산뜻한 자외선 차단제."
+      },
+      "image": "products/SS-1003.jpg"
+    },
+    {
+      "sku": "SS-1004",
+      "brand": "Northlight",
+      "name": "Night Repair Ampoule",
+      "volume_ml": 30,
+      "barcode": "8800000000053",
+      "category": [
+        "skincare",
+        "serum"
+      ],
+      "claims": [
+        "retinal 0.05%",
+        "fragrance-free"
+      ],
+      "variants": [
+        {
+          "id": "SS-1004-30",
+          "label": "30 ml",
+          "price": 26.0,
+          "stock": 8
+        }
+      ],
+      "campaign": {
+        "id": "CMP-03",
+        "label": "Shelf card: 2 for 40",
+        "ends_on": "2026-12-24"
+      },
+      "copy": {
+        "en": "Slow retinal for people who want to keep using it.",
+        "ko": "꾸준히 쓸 수 있게 설계한 저자극 레티날 앰플."
+      },
+      "image": "products/SS-1004.jpg"
+    },
+    {
+      "sku": "SS-2002",
+      "brand": "Halden",
+      "name": "Volume Shampoo",
+      "volume_ml": 400,
+      "barcode": "8800000000060",
+      "category": [
+        "haircare",
+        "shampoo"
+      ],
+      "claims": [
+        "sulfate-free",
+        "vegan"
+      ],
+      "variants": [
+        {
+          "id": "SS-2002-400",
+          "label": "400 ml",
+          "price": 15.5,
+          "stock": 27
+        }
+      ],
+      "campaign": null,
+      "copy": {
+        "en": "Body without the crunch.",
+        "ko": "뻣뻣함 없이 볼륨을 살리는 샴푸."
+      },
+      "image": "products/SS-2002.jpg"
+    },
+    {
+      "sku": "SS-2003",
+      "brand": "Halden",
+      "name": "Scalp Tonic",
+      "volume_ml": 100,
+      "barcode": "8800000000077",
+      "category": [
+        "haircare",
+        "scalp"
+      ],
+      "claims": [
+        "cooling",
+        "alcohol-free"
+      ],
+      "variants": [
+        {
+          "id": "SS-2003-100",
+          "label": "100 ml",
+          "price": 11.0,
+          "stock": 19
+        }
+      ],
+      "campaign": null,
+      "copy": {
+        "en": "For the scalp that itches by Thursday.",
+        "ko": "목요일이면 가려워지는 두피를 위한 토닉."
+      },
+      "image": "products/SS-2003.jpg"
+    },
+    {
+      "sku": "SS-3001",
+      "brand": "Miro",
+      "name": "Velvet Lip Tint",
+      "volume_ml": 4,
+      "barcode": "8800000000084",
+      "category": [
+        "makeup",
+        "lips"
+      ],
+      "claims": [
+        "transfer-resistant",
+        "refillable"
+      ],
+      "variants": [
+        {
+          "id": "SS-3001-04",
+          "label": "4 g",
+          "price": 13.0,
+          "stock": 52
+        }
+      ],
+      "campaign": {
+        "id": "CMP-04",
+        "label": "Shelf card: 3 shades, 3 for 30",
+        "ends_on": "2026-12-31"
+      },
+      "copy": {
+        "en": "Three shades that survive a meal.",
+        "ko": "식사 후에도 남는 세 가지 컬러."
+      },
+      "image": "products/SS-3001.jpg"
+    },
+    {
+      "sku": "SS-3002",
+      "brand": "Miro",
+      "name": "Cushion Foundation",
+      "volume_ml": 15,
+      "barcode": "8800000000091",
+      "category": [
+        "makeup",
+        "base"
+      ],
+      "claims": [
+        "SPF30",
+        "refillable"
+      ],
+      "variants": [
+        {
+          "id": "SS-3002-21N",
+          "label": "21 Neutral",
+          "price": 22.0,
+          "stock": 14
+        },
+        {
+          "id": "SS-3002-23W",
+          "label": "23 Warm",
+          "price": 22.0,
+          "stock": 9
+        }
+      ],
+      "campaign": null,
+      "copy": {
+        "en": "Two shades, honestly labelled.",
+        "ko": "정직하게 표기한 두 가지 호수."
+      },
+      "image": "products/SS-3002.jpg"
+    },
+    {
+      "sku": "SS-3003",
+      "brand": "Sable & Pine",
+      "name": "Brow Pencil",
+      "volume_ml": 1,
+      "barcode": "8800000000107",
+      "category": [
+        "makeup",
+        "brow"
+      ],
+      "claims": [
+        "waterproof",
+        "spoolie included"
+      ],
+      "variants": [
+        {
+          "id": "SS-3003-01",
+          "label": "01 Ash",
+          "price": 8.5,
+          "stock": 33
+        }
+      ],
+      "campaign": null,
+      "copy": {
+        "en": "A hard wax that draws hair, not blocks.",
+        "ko": "눈썹 결을 그려 주는 단단한 왁스 타입."
+      },
+      "image": "products/SS-3003.jpg"
+    },
+    {
+      "sku": "SS-4001",
+      "brand": "Kepa",
+      "name": "Hand Cream Trio",
+      "volume_ml": 150,
+      "barcode": "8800000000114",
+      "category": [
+        "skincare",
+        "hand"
+      ],
+      "claims": [
+        "three scents",
+        "gift box"
+      ],
+      "variants": [
+        {
+          "id": "SS-4001-150",
+          "label": "3 × 50 ml",
+          "price": 18.0,
+          "stock": 21
+        }
+      ],
+      "campaign": {
+        "id": "CMP-05",
+        "label": "Gift season bundle",
+        "ends_on": "2026-12-31"
+      },
+      "copy": {
+        "en": "Three tubes, none of them the same smell.",
+        "ko": "냄새가 겹치지 않는 세 가지 튜브."
+      },
+      "image": "products/SS-4001.jpg"
+    },
+    {
+      "sku": "SS-4002",
+      "brand": "Kepa",
+      "name": "Body Lotion",
+      "volume_ml": 300,
+      "barcode": "8800000000121",
+      "category": [
+        "skincare",
+        "body"
+      ],
+      "claims": [
+        "ceramide",
+        "fragrance-free"
+      ],
+      "variants": [
+        {
+          "id": "SS-4002-300",
+          "label": "300 ml",
+          "price": 14.0,
+          "stock": 25
+        }
+      ],
+      "campaign": null,
+      "copy": {
+        "en": "A lotion that does not need a second layer.",
+        "ko": "두 번 바를 필요 없는 바디 로션."
+      },
+      "image": "products/SS-4002.jpg"
+    }
+  ]
+}

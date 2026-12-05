@@ -1,0 +1,24 @@
+{
+  "note": "Deterministic stand-in for the Grok vision extraction call, used when XAI_API_KEY is unset.",
+  "model": "grok-vision",
+  "input": "sample_data/labels/label-01.jpg",
+  "candidate": {
+    "brand": "Halden",
+    "line": "Repair",
+    "name": "Repair Hair Mask",
+    "volume_ml": 200,
+    "barcode": "8800000000031",
+    "category": ["haircare", "treatment"],
+    "claims": ["protein", "silicone-free"],
+    "ingredients_summary": "hydrolysed keratin, panthenol, no silicones listed",
+    "image_box": { "x": 0.08, "y": 0.12, "w": 0.84, "h": 0.72 }
+  },
+  "confidence": {
+    "brand": 0.97,
+    "name": 0.93,
+    "volume_ml": 0.99,
+    "barcode": 0.71,
+    "claims": 0.62
+  },
+  "needs_review": ["barcode", "claims"]
+}
